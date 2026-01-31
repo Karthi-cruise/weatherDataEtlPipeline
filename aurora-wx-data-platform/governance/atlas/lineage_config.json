@@ -1,0 +1,40 @@
+{
+  "entities": [
+    {
+      "typeName": "aws_s3_bucket_object",
+      "attributes": {
+        "qualifiedName": "s3://aurora-wx-datalake/raw@aurora_wx",
+        "name": "raw",
+        "description": "Raw weather events zone"
+      }
+    },
+    {
+      "typeName": "aws_s3_bucket_object",
+      "attributes": {
+        "qualifiedName": "s3://aurora-wx-datalake/cleaned@aurora_wx",
+        "name": "cleaned",
+        "description": "Validated weather data"
+      }
+    },
+    {
+      "typeName": "aws_s3_bucket_object",
+      "attributes": {
+        "qualifiedName": "s3://aurora-wx-datalake/curated@aurora_wx",
+        "name": "curated",
+        "description": "Analytics-ready curated zone"
+      }
+    }
+  ],
+  "lineage": [
+    {
+      "from": "raw",
+      "to": "cleaned",
+      "process": "validation"
+    },
+    {
+      "from": "cleaned",
+      "to": "curated",
+      "process": "enrichment_and_aggregation"
+    }
+  ]
+}

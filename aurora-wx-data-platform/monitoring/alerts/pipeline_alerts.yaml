@@ -1,0 +1,26 @@
+# AURORA-WX Alert rules (Prometheus Alertmanager / Grafana)
+
+groups:
+  - name: aurora_wx_sla
+    rules:
+      - alert: HighPipelineLag
+        expr: pipeline_lag_seconds > 300
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Pipeline lag exceeds 5 min (SLA breach)"
+
+      - alert: ValidationFailureRate
+        expr: (weather_events_ingested_total - weather_events_validated_total) / weather_events_ingested_total > 0.005
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Data accuracy below 99.5% SLA"
+
+      - alert: APIDown
+        expr: up{job="aurora-wx-api"} == 0
+        for: 1m
+        labels:
+          severity: critical

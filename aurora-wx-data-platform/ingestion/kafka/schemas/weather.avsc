@@ -1,0 +1,20 @@
+{
+  "type": "record",
+  "name": "WeatherEvent",
+  "namespace": "com.aurorawx.weather",
+  "fields": [
+    {"name": "timestamp", "type": "long", "doc": "Event time in ms since epoch"},
+    {"name": "source", "type": "string", "doc": "Source identifier"},
+    {"name": "city", "type": ["null", "string"], "default": null},
+    {"name": "station_id", "type": ["null", "string"], "default": null},
+    {"name": "sensor_id", "type": ["null", "string"], "default": null},
+    {"name": "lat", "type": ["null", "double"], "default": null},
+    {"name": "lon", "type": ["null", "double"], "default": null},
+    {"name": "temp_c", "type": "double", "doc": "Temperature in Celsius"},
+    {"name": "humidity", "type": "int", "doc": "Relative humidity %"},
+    {"name": "pressure_hpa", "type": "double", "doc": "Pressure in hPa"},
+    {"name": "wind_speed_ms", "type": "double", "doc": "Wind speed m/s"},
+    {"name": "conditions", "type": "string", "doc": "Weather conditions"},
+    {"name": "trust_score", "type": "double", "doc": "Source reliability 0-1"}
+  ]
+}

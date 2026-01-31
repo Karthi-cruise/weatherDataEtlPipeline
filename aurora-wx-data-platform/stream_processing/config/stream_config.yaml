@@ -1,0 +1,20 @@
+# AURORA-WX Stream Processing Config
+
+spark:
+  app_name: aurora-wx-stream
+  watermark_delay_minutes: 10
+  trigger_interval: 1 minute
+
+flink:
+  watermark_delay_seconds: 600
+  checkpoint_interval: 60000
+
+windows:
+  tumbling_minutes: 5
+  sliding_window_minutes: 10
+  slide_minutes: 5
+
+anomaly:
+  temp_range_min: -50
+  temp_range_max: 60
+  max_temp_jump_celsius: 20

@@ -1,0 +1,29 @@
+# AURORA-WX Prometheus metrics
+# Scrape config for pipeline components
+
+scrape_configs:
+  - job_name: 'aurora-wx-api'
+    static_configs:
+      - targets: ['localhost:5000']
+    metrics_path: /metrics
+
+  - job_name: 'kafka-consumer'
+    static_configs:
+      - targets: ['localhost:9092']
+
+metrics:
+  - name: weather_events_ingested_total
+    type: counter
+    help: Total weather events ingested
+  - name: weather_events_validated_total
+    type: counter
+    help: Total events passing validation
+  - name: pipeline_lag_seconds
+    type: gauge
+    help: Consumer lag in seconds
+  - name: api_requests_total
+    type: counter
+    help: Total API requests
+  - name: api_request_duration_seconds
+    type: histogram
+    help: API request latency

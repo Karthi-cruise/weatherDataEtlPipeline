@@ -1,0 +1,22 @@
+{
+  "dashboard": {
+    "title": "AURORA-WX Pipeline",
+    "panels": [
+      {
+        "title": "Ingestion Rate",
+        "type": "graph",
+        "targets": [{"expr": "rate(weather_events_ingested_total[5m])"}]
+      },
+      {
+        "title": "Pipeline Lag",
+        "type": "graph",
+        "targets": [{"expr": "pipeline_lag_seconds"}]
+      },
+      {
+        "title": "API Latency P99",
+        "type": "stat",
+        "targets": [{"expr": "histogram_quantile(0.99, api_request_duration_seconds_bucket)"}]
+      }
+    ]
+  }
+}

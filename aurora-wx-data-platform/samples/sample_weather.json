@@ -1,0 +1,41 @@
+[
+  {
+    "timestamp": 1706700000000,
+    "source": "openweathermap",
+    "city": "London",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "temp_c": 12.5,
+    "humidity": 75,
+    "pressure_hpa": 1013,
+    "wind_speed_ms": 5.2,
+    "conditions": "Clouds",
+    "trust_score": 0.95
+  },
+  {
+    "timestamp": 1706700060000,
+    "source": "noaa",
+    "station_id": "GHCND:USW00094728",
+    "lat": 40.7128,
+    "lon": -74.0060,
+    "temp_c": 5.0,
+    "humidity": 60,
+    "pressure_hpa": 1020,
+    "wind_speed_ms": 8.1,
+    "conditions": "Clear",
+    "trust_score": 0.98
+  },
+  {
+    "timestamp": 1706700120000,
+    "source": "iot_sensor",
+    "sensor_id": "sensor-001",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "temp_c": 8.2,
+    "humidity": 82,
+    "pressure_hpa": 1008,
+    "wind_speed_ms": 3.0,
+    "conditions": "Rain",
+    "trust_score": 0.88
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "type": "record",
+  "name": "SensorEvent",
+  "namespace": "com.aurorawx.sensor",
+  "fields": [
+    {"name": "timestamp", "type": "long"},
+    {"name": "source", "type": "string"},
+    {"name": "sensor_id", "type": "string"},
+    {"name": "lat", "type": "double"},
+    {"name": "lon", "type": "double"},
+    {"name": "temp_c", "type": "double"},
+    {"name": "humidity", "type": "int"},
+    {"name": "pressure_hpa", "type": "double"},
+    {"name": "wind_speed_ms", "type": "double"},
+    {"name": "conditions", "type": "string"},
+    {"name": "trust_score", "type": "double"}
+  ]
+}

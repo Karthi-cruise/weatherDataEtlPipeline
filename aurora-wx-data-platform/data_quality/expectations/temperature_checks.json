@@ -1,0 +1,21 @@
+{
+  "expectations": [
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "temp_c",
+        "min_value": -50,
+        "max_value": 60
+      },
+      "meta": {
+        "notes": "Valid Earth temperature range"
+      }
+    },
+    {
+      "expectation_type": "expect_column_values_to_not_be_null",
+      "kwargs": {
+        "column": "temp_c"
+      }
+    }
+  ]
+}

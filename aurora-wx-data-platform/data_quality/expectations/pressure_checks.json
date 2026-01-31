@@ -1,0 +1,15 @@
+{
+  "expectations": [
+    {
+      "expectation_type": "expect_column_values_to_be_between",
+      "kwargs": {
+        "column": "pressure_hpa",
+        "min_value": 870,
+        "max_value": 1085
+      },
+      "meta": {
+        "notes": "World record low/high sea-level pressure"
+      }
+    }
+  ]
+}
